@@ -1,5 +1,7 @@
 # fdm-gcode-analyzer
 
+[![ci](https://github.com/andrew-myers-collab/fdm-gcode-analyzer/actions/workflows/ci.yml/badge.svg)](https://github.com/andrew-myers-collab/fdm-gcode-analyzer/actions/workflows/ci.yml)
+
 Slicer time and filament figures are hard to check, and they hide the per-move flow peaks that cause under-extrusion on fast prints. This tool reads a fused deposition modeling (FDM) G-code file, replays every move with one stated motion model, and prints a time estimate, filament length and mass, peak volumetric flow, retraction count, and a per-layer summary. It uses only the Python standard library.
 
 ## Quick start
